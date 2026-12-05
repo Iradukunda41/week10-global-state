@@ -1,7 +1,7 @@
 # Rwanda Explorer Trips
 
 Trip-planning app: browse destinations, build a day-by-day itinerary, manage a budget and check out a simulated booking.
-**Author:** Iradukunda Flora · **Live link:** _add URL_ · **Video:** _add URL_
+**Author:** Iradukunda Flora · **Live link:** https://week10-global-state-8sfu.vercel.app · 
 
 ## Run locally
 ```bash
