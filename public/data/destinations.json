@@ -1,0 +1,14 @@
+[
+  {"id":"kigali","name":"Kigali","region":"Kigali","type":"city","description":"Rwanda's capital: memorials, craft markets and the best coffee scene in the country.",
+   "activities":[{"id":"kigali-memorial","name":"Genocide Memorial visit","cost":0},{"id":"kigali-food","name":"Food and coffee walking tour","cost":35000},{"id":"kigali-art","name":"Inema Arts Center visit","cost":10000}]},
+  {"id":"musanze","name":"Musanze","region":"Northern","type":"nature","description":"Base for Volcanoes National Park, gorillas and golden monkeys.",
+   "activities":[{"id":"musanze-gorilla","name":"Gorilla trekking permit","cost":1500000},{"id":"musanze-caves","name":"Musanze Caves tour","cost":30000},{"id":"musanze-hike","name":"Mount Bisoke hike","cost":75000}]},
+  {"id":"rubavu","name":"Rubavu","region":"Western","type":"lake","description":"Beaches on Lake Kivu with sunsets and kayaking.",
+   "activities":[{"id":"rubavu-kayak","name":"Lake Kivu kayaking","cost":25000},{"id":"rubavu-beach","name":"Beach day at Gisenyi","cost":5000},{"id":"rubavu-coffee","name":"Coffee plantation tour","cost":20000}]},
+  {"id":"nyungwe","name":"Nyungwe","region":"Western","type":"nature","description":"One of Africa's oldest rainforests, with chimpanzees and a canopy walk.",
+   "activities":[{"id":"nyungwe-canopy","name":"Canopy walkway","cost":70000},{"id":"nyungwe-chimp","name":"Chimpanzee trekking","cost":250000},{"id":"nyungwe-tea","name":"Gisakura tea estate tour","cost":15000}]},
+  {"id":"akagera","name":"Akagera","region":"Eastern","type":"nature","description":"Rwanda's savannah park, home to the Big Five.",
+   "activities":[{"id":"akagera-drive","name":"Game drive","cost":120000},{"id":"akagera-boat","name":"Boat safari","cost":60000},{"id":"akagera-camp","name":"Night camping","cost":90000}]},
+  {"id":"huye","name":"Huye","region":"Southern","type":"culture","description":"The country's intellectual capital with its national museum.",
+   "activities":[{"id":"huye-museum","name":"Ethnographic Museum","cost":15000},{"id":"huye-king","name":"King's Palace, Nyanza","cost":20000},{"id":"huye-arboretum","name":"Arboretum walk","cost":3000}]}
+]
