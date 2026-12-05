@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:focus-visible { outline: 3px solid #0f766e; outline-offset: 2px; }
+body { @apply bg-stone-50 text-stone-900 dark:bg-stone-900 dark:text-stone-100; font-family: system-ui, sans-serif; }
